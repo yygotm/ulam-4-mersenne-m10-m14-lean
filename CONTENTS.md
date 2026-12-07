@@ -71,7 +71,7 @@ Sizes are in bytes. `MANIFEST.sha256` covers the distributed files other than it
 | CONTENTS.md | 7,986 |
 | LICENSE | 1,073 |
 | MANIFEST.sha256 | 5,636 |
-| README.md | 9,619 |
+| README.md | 9,617 |
 | REPRODUCE.md | 9,145 |
 | formalization/common/Base.lean | 2,996 |
 | formalization/common/Blocks.lean | 4,501 |
