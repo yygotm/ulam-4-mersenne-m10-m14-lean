@@ -1,0 +1,42 @@
+name = "ulamLean14Production"
+defaultTargets = ["Case14DefsWide"]
+
+[[lean_lib]]
+name = "UlamCore"
+precompileModules = true
+roots = ["Base", "Finite", "Blocks", "General", "Packed", "Middle", "Convolution", "Prefix", "PairCount", "OddPairs", "Fast"]
+
+[[lean_lib]]
+name = "UlamWindow"
+precompileModules = true
+roots = ["WindowFast"]
+
+[[lean_lib]]
+name = "Case14Defs"
+precompileModules = true
+roots = ["Case14Core", "Case14Defs"]
+
+[[lean_lib]]
+name = "Case14DefsWide"
+precompileModules = true
+roots = ["Wide14", "Case14DefsWide"]
+
+[[lean_lib]]
+name = "Case14BaseWide"
+roots = ["Case14BaseWide"]
+
+[[lean_lib]]
+name = "Case14LeftWide"
+roots = ["Case14LeftWide"]
+
+[[lean_lib]]
+name = "Case14RightWide"
+roots = ["Case14RightWide"]
+
+[[lean_lib]]
+name = "Case16383Wide"
+roots = ["Case16383Wide"]
+
+[[lean_exe]]
+name = "negative14"
+root = "Negative14"

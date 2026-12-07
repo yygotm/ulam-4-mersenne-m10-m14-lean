@@ -1,0 +1,487 @@
+REBUILD by Claude side, start 2026-12-07T17:43:42Z
+SOURCE SHA256 BEGIN
+c97ab8aa3cc44b4ffad2e5156dc80b2248131bba2118f02412cd9043110219cd  /src/Base.lean
+e4104df96eef0e054707d2d0df5e146a831bcf4687892c63784ef2fecc8d277c  /src/Blocks.lean
+58dc670c4c56130958fdfa2181a7e030ff1d8051059b70a5f40c37829edf2b55  /src/Case14Base.lean
+5fe17682200b0b9f860af06f8d133554336b20cf632729421192248b9946ae8b  /src/Case14BaseWide.lean
+133663ef910d2eda652519a9566ef0994bd8c0ba809273c9cd64253bbbd1b5ea  /src/Case14Core.lean
+0b9107bb56993ec0e8b270037c7d656735921f42452ad795cb0c3a3633429147  /src/Case14Defs.lean
+3847c791f634bff6bb0fee1036dba33e23bc13c26971827d8187c53c82e43c71  /src/Case14DefsWide.lean
+86f75c8af289cb86eb54170be8df8c0238e4567c7b6bf0a8c63fca2a5577dd08  /src/Case14Left.lean
+0f29a6510d98f15bcae93905c7d14468483026c2ab26859ceef5082c20bf6532  /src/Case14LeftWide.lean
+8d0010543504f58980fa89f41924b6b9da56df0daf0275f038184facec60ad02  /src/Case14Right.lean
+805d333bdfef2bfb15e8dbaade5f1c2f9e76ccb2fcd7d638ce5dc936977ea346  /src/Case14RightWide.lean
+3bc5d1bb8b2543b79c5c219f29eab44baf1279200be2640bccc61331ec73a6cf  /src/Case16383.lean
+ada99ed6e20bb5e1521050aa587c89c8dfe1d31c7ce5e37090854f1692226404  /src/Case16383Wide.lean
+76a881aac23f65813979defefada5ee9fd05673ad12adc4a3c3ed7d18e21541d  /src/Convolution.lean
+53236ebab9bdfebed1f7d612e88da9b0130d32d74fa6ed9a3d0df5cfc4bed206  /src/Fast.lean
+a6005929eb396578764819b238a78bf5348fe94197b4af4a90e5945a7c2ff019  /src/Finite.lean
+278594c23790752e0ceb55ff3ef323cd65a387e37bdce6507a15cef1c45dd443  /src/General.lean
+1d40b332e04814bfac52c7fdf55978b75302fb8d4454e059879b2642c87df7eb  /src/Middle.lean
+e806218a79ccca5386aac39bcbd5f06edd30dbac7e032291e4adcf76932fa39e  /src/Negative14.lean
+67d6a4ef7504610197e0fd6757308b9f47cb35d45462a517abeb63fa33ff7749  /src/OddPairs.lean
+3406c6e0ce0698d99b5edd7b2ad26084743aa828170673933ff5b4837f3711f1  /src/Packed.lean
+3aea3e7d32c4d2691ab9f90fcc3093e3fbb06d85ad3f25bb81bbcba948ec584a  /src/PairCount.lean
+cb81a30ba6c2645e9375a52da7fdfd537e28e0fcbfed31341364804b95fd98be  /src/Pilot.lean
+3aec7fbf8705d1706747c9b3e2af04cb297080b3e9a481d41f5745537d17d145  /src/Prefix.lean
+3cd40434f32e36419f5c2559f9ab2d2ab07b389bc1ac503f74d01bb842ff2335  /src/Wide14.lean
+51d10362650c4727b5615b1c0ce87ded4c7f7aa056dc903961cad8996f37ed5c  /src/WindowFast.lean
+098e66771dc0db1bb11f2ee26d94fdfd4385f6955e3e3f44431aa87a97c1cd96  /src/lean-toolchain
+e5b22e9a714677b0fffd30e5b56b5a881c6d30d9c520fda2a12c9b1bb15af87d  /src/lakefile-14-wide.toml
+3a397f4fa7934d1d3144bd502be034dbdbd863c13c07b1100dadc4626ef34fb0  /src/audit-14-wide.sh
+656dfbcc6905043eaee6739d413105a38612604277a5e9804677e29c680098d4  /src/run-14-wide.sh
+eb14a927dae3d57a789d3c2640cae5ff002b50d36e845b0f4fcd1b84f5005664  /src/measure-14.py
+3edbec173776588b9d8a6e323aa4cad8e1125db7043b1b0591b6e5ace5427c5c  /src/extract-zstd.c
+SOURCE SHA256 END
+COMMAND ['bash', '/src/run-14-wide.sh', 'proof']
+/src/lean-4.36.0-linux.tar.zst: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+CLEAN BUILD .lake absent memory.max=25769803776 memory.swap.max=0 network=lo
+PHASE START Case14DefsWide 2026-12-07T17:44:02Z
+info: ulamLean14Production: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+⚠ [2/64] Built Base (631ms)
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+✔ [4/64] Built Base:c.o (86ms)
+✔ [5/64] Built Base:dynlib (33ms)
+✔ [6/64] Built Finite (840ms)
+✔ [8/64] Built Finite:c.o (315ms)
+✔ [9/64] Built Finite:dynlib (35ms)
+✔ [10/64] Built Convolution (560ms)
+⚠ [12/64] Built Blocks (617ms)
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [14/64] Built Convolution:c.o (87ms)
+✔ [15/64] Built Blocks:c.o (111ms)
+✔ [16/64] Built Convolution:dynlib (37ms)
+✔ [17/64] Built Blocks:dynlib (33ms)
+⚠ [18/64] Built Packed (802ms)
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [20/64] Built Packed:c.o (210ms)
+✔ [21/64] Built Packed:dynlib (33ms)
+✔ [22/64] Built Middle (598ms)
+✔ [24/64] Built General (1.8s)
+✔ [26/64] Built Middle:c.o (180ms)
+✔ [27/64] Built Middle:dynlib (32ms)
+✔ [28/64] Built General:c.o (53ms)
+✔ [29/64] Built General:dynlib (31ms)
+⚠ [30/64] Built Prefix (697ms)
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [32/64] Built Prefix:c.o (99ms)
+✔ [33/64] Built Prefix:dynlib (64ms)
+✔ [34/64] Built PairCount (673ms)
+✔ [36/64] Built PairCount:c.o (100ms)
+✔ [37/64] Built PairCount:dynlib (34ms)
+✔ [38/64] Built OddPairs (791ms)
+✔ [40/64] Built OddPairs:c.o (67ms)
+✔ [41/64] Built OddPairs:dynlib (32ms)
+✔ [42/64] Built Fast (939ms)
+✔ [44/64] Built Fast:c.o (66ms)
+✔ [45/64] Built UlamCore:shared (35ms)
+✔ [46/64] Built WindowFast (548ms)
+✔ [48/64] Built WindowFast:c.o (108ms)
+✔ [49/64] Built UlamWindow:shared (39ms)
+⚠ [50/64] Built Case14Core (1.1s)
+warning: Case14Core.lean:22:14: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [52/64] Built Case14Core:c.o (139ms)
+✔ [53/64] Built Case14Core:dynlib (36ms)
+✔ [54/64] Built Case14Defs (335ms)
+✔ [56/64] Built Case14Defs:c.o (63ms)
+✔ [57/64] Built Case14Defs:shared (38ms)
+✔ [58/64] Built Wide14 (477ms)
+✔ [60/64] Built Wide14:c.o (220ms)
+✔ [61/64] Built Wide14:dynlib (41ms)
+✔ [62/64] Built Case14DefsWide (353ms)
+Build completed successfully (64 jobs).
+PHASE DONE Case14DefsWide 2026-12-07T17:44:14Z
+Ulam.Case16383.finishWide {baseCheck : Ulam.Packed.wideBase14OK Ulam.Case16383.cfg 8192 29 = true}
+  {leftCheck : Ulam.Packed.wideWindow14OK Ulam.Case16383.cfg 8192 20 Ulam.Case16383.cfg.s 45 = true}
+  {rightCheck :
+    Ulam.Packed.wideWindow14OK Ulam.Case16383.cfg 8192 20 (Ulam.Case16383.cfg.s + Ulam.Case16383.cfg.length) 43 = true}
+  (n : Nat) (hn : n % 2 = 0) : Ulam.U 16383 n ↔ n = 4 ∨ n = 32770 ∨ n = 65536 ∨ n = 1073643518
+'Ulam.Packed.wideBase14OK_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Packed.wideWindow14OK_eq' depends on axioms: [propext, Quot.sound]
+'Ulam.Case16383.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Packed.clippedDelay14_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Packed.window14OK_spec' depends on axioms: [propext, Quot.sound]
+KERNEL CONTROLS PASS U(4,16383): 4 belongs, 6 does not
+PHASE START Case14BaseWide 2026-12-07T17:44:14Z
+⚠ [2/68] Replayed Base
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [12/68] Replayed Blocks
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [16/68] Replayed Packed
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/68] Replayed Prefix
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/68] Replayed Case14Core
+warning: Case14Core.lean:22:14: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [64/68] Built Case14DefsWide:c.o (74ms)
+✔ [65/68] Built Case14DefsWide:shared (37ms)
+MONITOR seconds=120.0 current_bytes=8080224256 peak_bytes=8080224256 anon_bytes=4547010560
+MONITOR seconds=240.0 current_bytes=8080224256 peak_bytes=8080224256 anon_bytes=4547014656
+MONITOR seconds=360.0 current_bytes=10579517440 peak_bytes=10888019968 anon_bytes=7041343488
+MONITOR seconds=480.0 current_bytes=21276360704 peak_bytes=21277118464 anon_bytes=17717768192
+MONITOR seconds=600.0 current_bytes=15820582912 peak_bytes=25769803776 anon_bytes=12854951936
+MONITOR seconds=720.0 current_bytes=14662303744 peak_bytes=25769803776 anon_bytes=11698356224
+MONITOR seconds=840.0 current_bytes=13591269376 peak_bytes=25769803776 anon_bytes=10631487488
+MONITOR seconds=960.0 current_bytes=11865169920 peak_bytes=25769803776 anon_bytes=9907974144
+MONITOR seconds=1080.0 current_bytes=13099372544 peak_bytes=25769803776 anon_bytes=11139330048
+MONITOR seconds=1200.0 current_bytes=11032408064 peak_bytes=25769803776 anon_bytes=9076310016
+MONITOR seconds=1320.0 current_bytes=11940474880 peak_bytes=25769803776 anon_bytes=9982738432
+ℹ [66/68] Built Case14BaseWide (1318s)
+info: Case14BaseWide.lean:3:0: generated full odd table for base
+odd recurrence PASS
+near finite interval PASS
+far finite interval PASS
+prefix integer encoded
+prefix integer squared
+exact prefix convolution PASS
+Build completed successfully (68 jobs).
+PHASE DONE Case14BaseWide 2026-12-07T18:06:13Z
+PHASE START Case14LeftWide 2026-12-07T18:06:13Z
+⚠ [2/68] Replayed Base
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [12/68] Replayed Blocks
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [16/68] Replayed Packed
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/68] Replayed Prefix
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/68] Replayed Case14Core
+warning: Case14Core.lean:22:14: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MONITOR seconds=1440.0 current_bytes=17101185024 peak_bytes=25769803776 anon_bytes=15121993728
+MONITOR seconds=1560.0 current_bytes=19023966208 peak_bytes=25769803776 anon_bytes=17040662528
+MONITOR seconds=1680.0 current_bytes=19086389248 peak_bytes=25769803776 anon_bytes=17102376960
+MONITOR seconds=1800.0 current_bytes=16786649088 peak_bytes=25769803776 anon_bytes=14807031808
+MONITOR seconds=1920.0 current_bytes=15048654848 peak_bytes=25769803776 anon_bytes=13072629760
+MONITOR seconds=2040.0 current_bytes=10589270016 peak_bytes=25769803776 anon_bytes=8621760512
+MONITOR seconds=2160.0 current_bytes=13508317184 peak_bytes=25769803776 anon_bytes=11535343616
+MONITOR seconds=2280.0 current_bytes=17911255040 peak_bytes=25769803776 anon_bytes=15929524224
+MONITOR seconds=2400.0 current_bytes=19025448960 peak_bytes=25769803776 anon_bytes=17042001920
+MONITOR seconds=2520.0 current_bytes=19613401088 peak_bytes=25769803776 anon_bytes=17628188672
+MONITOR seconds=2640.0 current_bytes=17668661248 peak_bytes=25769803776 anon_bytes=15688060928
+MONITOR seconds=2760.0 current_bytes=14953156608 peak_bytes=25769803776 anon_bytes=12962328576
+MONITOR seconds=2880.0 current_bytes=11077066752 peak_bytes=25769803776 anon_bytes=9108643840
+MONITOR seconds=3000.0 current_bytes=18485039104 peak_bytes=25769803776 anon_bytes=16502132736
+MONITOR seconds=3120.0 current_bytes=18794733568 peak_bytes=25769803776 anon_bytes=16811618304
+MONITOR seconds=3240.0 current_bytes=17280348160 peak_bytes=25769803776 anon_bytes=15299616768
+MONITOR seconds=3360.0 current_bytes=14237413376 peak_bytes=25769803776 anon_bytes=12263112704
+MONITOR seconds=3480.0 current_bytes=15017824256 peak_bytes=25769803776 anon_bytes=13041610752
+MONITOR seconds=3600.0 current_bytes=18710851584 peak_bytes=25769803776 anon_bytes=16708648960
+MONITOR seconds=3720.0 current_bytes=17811066880 peak_bytes=25769803776 anon_bytes=15829643264
+MONITOR seconds=3840.0 current_bytes=20011216896 peak_bytes=25769803776 anon_bytes=18024681472
+MONITOR seconds=3960.0 current_bytes=18836709376 peak_bytes=25769803776 anon_bytes=16852594688
+ℹ [66/68] Built Case14LeftWide (2648s)
+info: Case14LeftWide.lean:3:0: window start 0
+propagation begins round 4
+propagation begins round 8
+propagation begins round 12
+propagation begins round 16
+propagation begins round 20
+propagation begins round 24
+propagation begins round 28
+propagation begins round 32
+propagation begins round 36
+propagation begins round 40
+propagation begins round 44
+reject one fewer propagation round PASS
+complete central block PASS
+Build completed successfully (68 jobs).
+PHASE DONE Case14LeftWide 2026-12-07T18:50:21Z
+PHASE START Case14RightWide 2026-12-07T18:50:21Z
+⚠ [2/68] Replayed Base
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [12/68] Replayed Blocks
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [16/68] Replayed Packed
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/68] Replayed Prefix
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/68] Replayed Case14Core
+warning: Case14Core.lean:22:14: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MONITOR seconds=4080.0 current_bytes=17777786880 peak_bytes=25769803776 anon_bytes=15795470336
+MONITOR seconds=4200.0 current_bytes=17730400256 peak_bytes=25769803776 anon_bytes=15748890624
+MONITOR seconds=4320.0 current_bytes=17561559040 peak_bytes=25769803776 anon_bytes=15580180480
+MONITOR seconds=4440.0 current_bytes=14559293440 peak_bytes=25769803776 anon_bytes=12583133184
+MONITOR seconds=4560.0 current_bytes=12279840768 peak_bytes=25769803776 anon_bytes=10308710400
+MONITOR seconds=4680.0 current_bytes=13944836096 peak_bytes=25769803776 anon_bytes=11970375680
+MONITOR seconds=4800.0 current_bytes=19086589952 peak_bytes=25769803776 anon_bytes=17101606912
+MONITOR seconds=4920.0 current_bytes=19388284928 peak_bytes=25769803776 anon_bytes=17403011072
+MONITOR seconds=5040.0 current_bytes=18613411840 peak_bytes=25769803776 anon_bytes=16629698560
+MONITOR seconds=5160.0 current_bytes=15361675264 peak_bytes=25769803776 anon_bytes=13384581120
+MONITOR seconds=5280.0 current_bytes=12097536000 peak_bytes=25769803776 anon_bytes=10127179776
+MONITOR seconds=5400.1 current_bytes=18075930624 peak_bytes=25769803776 anon_bytes=16094810112
+MONITOR seconds=5520.1 current_bytes=18985693184 peak_bytes=25769803776 anon_bytes=17002307584
+MONITOR seconds=5640.1 current_bytes=17157726208 peak_bytes=25769803776 anon_bytes=15177900032
+MONITOR seconds=5760.1 current_bytes=14687027200 peak_bytes=25769803776 anon_bytes=12711993344
+MONITOR seconds=5880.1 current_bytes=13010132992 peak_bytes=25769803776 anon_bytes=11037949952
+MONITOR seconds=6000.1 current_bytes=17530462208 peak_bytes=25769803776 anon_bytes=15522824192
+MONITOR seconds=6120.1 current_bytes=18044878848 peak_bytes=25769803776 anon_bytes=16063094784
+MONITOR seconds=6240.1 current_bytes=19021496320 peak_bytes=25769803776 anon_bytes=17037770752
+MONITOR seconds=6360.1 current_bytes=19038068736 peak_bytes=25769803776 anon_bytes=17054097408
+MONITOR seconds=6480.1 current_bytes=18924990464 peak_bytes=25769803776 anon_bytes=16941072384
+ℹ [66/68] Built Case14RightWide (2504s)
+info: Case14RightWide.lean:3:0: window start 8589934592
+propagation begins round 4
+propagation begins round 8
+propagation begins round 12
+propagation begins round 16
+propagation begins round 20
+propagation begins round 24
+propagation begins round 28
+propagation begins round 32
+propagation begins round 36
+propagation begins round 40
+reject one fewer propagation round PASS
+complete central block PASS
+Build completed successfully (68 jobs).
+PHASE DONE Case14RightWide 2026-12-07T19:32:06Z
+PHASE START Case16383Wide 2026-12-07T19:32:06Z
+⚠ [2/74] Replayed Base
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [12/74] Replayed Blocks
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [16/74] Replayed Packed
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/74] Replayed Prefix
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/74] Replayed Case14Core
+warning: Case14Core.lean:22:14: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [66/74] Replayed Case14BaseWide
+info: Case14BaseWide.lean:3:0: generated full odd table for base
+odd recurrence PASS
+near finite interval PASS
+far finite interval PASS
+prefix integer encoded
+prefix integer squared
+exact prefix convolution PASS
+ℹ [68/74] Replayed Case14LeftWide
+info: Case14LeftWide.lean:3:0: window start 0
+propagation begins round 4
+propagation begins round 8
+propagation begins round 12
+propagation begins round 16
+propagation begins round 20
+propagation begins round 24
+propagation begins round 28
+propagation begins round 32
+propagation begins round 36
+propagation begins round 40
+propagation begins round 44
+reject one fewer propagation round PASS
+complete central block PASS
+ℹ [70/74] Replayed Case14RightWide
+info: Case14RightWide.lean:3:0: window start 8589934592
+propagation begins round 4
+propagation begins round 8
+propagation begins round 12
+propagation begins round 16
+propagation begins round 20
+propagation begins round 24
+propagation begins round 28
+propagation begins round 32
+propagation begins round 36
+propagation begins round 40
+reject one fewer propagation round PASS
+complete central block PASS
+✔ [72/74] Built Case16383Wide (306ms)
+Build completed successfully (74 jobs).
+PHASE DONE Case16383Wide 2026-12-07T19:32:07Z
+Ulam.Case16383.even_terms (n : Nat) (hn : n % 2 = 0) : Ulam.U 16383 n ↔ n = 4 ∨ n = 32770 ∨ n = 65536 ∨ n = 1073643518
+Ulam.Case16383.four_present : Ulam.U 16383 4 ∧ Ulam.U 16383 32770 ∧ Ulam.U 16383 65536 ∧ Ulam.U 16383 1073643518
+Ulam.Case16383.not_three : ¬∀ (n : Nat), n % 2 = 0 → (Ulam.U 16383 n ↔ n = 4 ∨ n = 32770 ∨ n = 65536)
+Ulam.Case16383.left_one_fewer : Ulam.Packed.sharedBlockOK Ulam.Case16383.cfg 8192 20 Ulam.Case16383.cfg.s 45 = false
+Ulam.Case16383.right_one_fewer :
+  Ulam.Packed.sharedBlockOK Ulam.Case16383.cfg 8192 20 (Ulam.Case16383.cfg.s + Ulam.Case16383.cfg.length) 43 = false
+'Ulam.u_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Packed.even_terms14_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Case16383.even_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case16383.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case16383.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case16383.right_checked._native.native_decide.ax_1_1]
+'Ulam.Case16383.four_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case16383.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case16383.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case16383.right_checked._native.native_decide.ax_1_1]
+'Ulam.Case16383.not_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case16383.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case16383.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case16383.right_checked._native.native_decide.ax_1_1]
+NegativeClaim.lean:4:2: error: Tactic `decide` proved that the proposition
+  1073643518 + 2 = 4 ∨ 1073643518 + 2 = 32770 ∨ 1073643518 + 2 = 65536 ∨ 1073643518 + 2 = 1073643518
+is false
+PROOF AUDIT PASS m=14 v=16383 F=1073643518
+PHASE START negative14 2026-12-07T19:32:07Z
+⚠ [2/61] Replayed Base
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [12/61] Replayed Blocks
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [16/61] Replayed Packed
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/61] Replayed Prefix
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/61] Replayed Case14Core
+warning: Case14Core.lean:22:14: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [58/61] Built Negative14 (424ms)
+✔ [60/61] Built Negative14:c.o (138ms)
+✔ [61/61] Built negative14:exe (402ms)
+Build completed successfully (61 jobs).
+PHASE DONE negative14 2026-12-07T19:32:08Z
+reject flipped seed-row bit PASS
+reject flipped nonseed bit PASS
+DATA AUDIT PASS m=14 v=16383 F=1073643518
+AUDIT PASS m=14 v=16383 F=1073643518
+MEASURE elapsed_seconds=6543.928 cgroup_peak_bytes=25769803776 max_rss_KiB=23904312 status=0
+MEMORY_EVENTS low 0; high 0; max 11745; oom 0; oom_kill 0; oom_group_kill 0; 
+INNER_EXIT=0 end 2026-12-07T19:32:47Z

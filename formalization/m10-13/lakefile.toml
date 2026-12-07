@@ -1,0 +1,32 @@
+name = "ulamMersenne10To13"
+defaultTargets = ["Case1023"]
+
+[[lean_lib]]
+name = "UlamCore"
+precompileModules = true
+roots = ["Base", "Finite", "Blocks", "General", "Packed", "Middle", "Convolution", "Prefix", "PairCount", "OddPairs", "Fast"]
+
+[[lean_lib]]
+name = "UlamWindow"
+precompileModules = true
+roots = ["WindowFast"]
+
+[[lean_lib]]
+name = "Case1023"
+roots = ["Case1023"]
+
+[[lean_lib]]
+name = "Case2047"
+roots = ["Case2047"]
+
+[[lean_lib]]
+name = "Case4095"
+roots = ["Case4095"]
+
+[[lean_lib]]
+name = "Case8191"
+roots = ["Case8191"]
+
+[[lean_exe]]
+name = "boundBench"
+root = "Bench"

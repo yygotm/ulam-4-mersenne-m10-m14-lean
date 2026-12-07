@@ -1,0 +1,146 @@
+HOST image=gcc@sha256:9188ac751ca24431dc43dbd142a223c98ea74f01d2858e84d30ba342a0d67844 platform=linux/amd64 memory=8g swap_limit=8g network=none cpus=4
+/lean-release.tar.zst: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+CLEAN BUILD .lake absent memory.max=8589934592 memory.swap.max=0 network=lo
+COMMAND ['bash', './audit.sh', '12', 'all']
+⚠ [2/48] Built Base (665ms)
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+✔ [4/48] Built Base:c.o (110ms)
+✔ [5/48] Built Base:dynlib (36ms)
+✔ [6/48] Built Finite (833ms)
+✔ [8/48] Built Finite:c.o (308ms)
+✔ [9/48] Built Finite:dynlib (37ms)
+✔ [10/48] Built Convolution (495ms)
+⚠ [12/48] Built Blocks (557ms)
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [14/48] Built Convolution:c.o (105ms)
+✔ [15/48] Built Blocks:c.o (107ms)
+✔ [16/48] Built Blocks:dynlib (37ms)
+✔ [17/48] Built Convolution:dynlib (35ms)
+⚠ [18/48] Built Packed (927ms)
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [20/48] Built Packed:c.o (274ms)
+✔ [21/48] Built Packed:dynlib (42ms)
+✔ [22/48] Built Middle (672ms)
+✔ [24/48] Built General (1.0s)
+✔ [26/48] Built General:c.o (58ms)
+✔ [27/48] Built Middle:c.o (177ms)
+✔ [28/48] Built Middle:dynlib (40ms)
+✔ [29/48] Built General:dynlib (35ms)
+⚠ [30/48] Built Prefix (710ms)
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [32/48] Built Prefix:c.o (100ms)
+✔ [33/48] Built Prefix:dynlib (36ms)
+✔ [34/48] Built PairCount (631ms)
+✔ [36/48] Built PairCount:c.o (97ms)
+✔ [37/48] Built PairCount:dynlib (33ms)
+✔ [38/48] Built OddPairs (827ms)
+✔ [40/48] Built OddPairs:c.o (71ms)
+✔ [41/48] Built OddPairs:dynlib (37ms)
+✔ [42/48] Built Fast (928ms)
+✔ [44/48] Built Fast:c.o (68ms)
+✔ [45/48] Built UlamCore:shared (37ms)
+ℹ [46/48] Built Case4095 (434s)
+info: Case4095.lean:32:0: 'Ulam.Case4095.even_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_checked._native.native_decide.ax_1_1,
+ left_checked._native.native_decide.ax_1_1,
+ right_checked._native.native_decide.ax_1_1]
+info: Case4095.lean:33:0: 'Ulam.Case4095.four_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_checked._native.native_decide.ax_1_1,
+ left_checked._native.native_decide.ax_1_1,
+ right_checked._native.native_decide.ax_1_1]
+Build completed successfully (48 jobs).
+Ulam.Case4095.even_terms (n : Nat) (hn : n % 2 = 0) : Ulam.U 4095 n ↔ n = 4 ∨ n = 8194 ∨ n = 16384 ∨ n = 67084286
+Ulam.Case4095.four_present : Ulam.U 4095 4 ∧ Ulam.U 4095 8194 ∧ Ulam.U 4095 16384 ∧ Ulam.U 4095 67084286
+Ulam.Case4095.not_three : ¬∀ (n : Nat), n % 2 = 0 → (Ulam.U 4095 n ↔ n = 4 ∨ n = 8194 ∨ n = 16384)
+'Ulam.u_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Packed.packed_even_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Case4095.even_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case4095.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case4095.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case4095.right_checked._native.native_decide.ax_1_1]
+'Ulam.Case4095.four_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case4095.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case4095.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case4095.right_checked._native.native_decide.ax_1_1]
+'Ulam.Case4095.not_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case4095.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case4095.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case4095.right_checked._native.native_decide.ax_1_1]
+NegativeClaim.lean:4:2: error: Tactic `decide` proved that the proposition
+  67084286 + 2 = 4 ∨ 67084286 + 2 = 8194 ∨ 67084286 + 2 = 16384 ∨ 67084286 + 2 = 67084286
+is false
+PROOF AUDIT PASS m=12 v=4095 F=67084286
+⚠ [2/53] Replayed Base
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [12/53] Replayed Blocks
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [16/53] Replayed Packed
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [26/53] Replayed Prefix
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [46/53] Built WindowFast (475ms)
+✔ [48/53] Built WindowFast:c.o (116ms)
+✔ [49/53] Built UlamWindow:shared (41ms)
+✔ [50/53] Built Bench (431ms)
+✔ [52/53] Built Bench:c.o (246ms)
+✔ [53/53] Built boundBench:exe (263ms)
+Build completed successfully (53 jobs).
+m=12 v=4095 d=33542143 B0=4294967296 rows=1048576
+generate: elapsed_ms=4302 peak_bytes=5312917504 current_bytes=3759415296
+reject flipped seed-row bit PASS: elapsed_ms=3 peak_bytes=5312917504 current_bytes=3767803904
+reject flipped nonseed bit PASS: elapsed_ms=3 peak_bytes=5312917504 current_bytes=3776192512
+reject one fewer left round PASS: elapsed_ms=252676 peak_bytes=5312917504 current_bytes=3793903616
+reject one fewer right round PASS: elapsed_ms=249277 peak_bytes=5312917504 current_bytes=3768483840
+DATA AUDIT PASS m=12 v=4095 F=67084286
+AUDIT PASS m=12 v=4095 F=67084286
+MEASURE elapsed_seconds=951.907 cgroup_peak_bytes=5312917504 max_rss_KiB=2478748 status=0
+MEMORY_EVENTS low 0; high 0; max 0; oom 0; oom_kill 0; oom_group_kill 0; 
+HOST docker_exit=0

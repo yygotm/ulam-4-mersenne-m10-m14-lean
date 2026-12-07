@@ -1,0 +1,108 @@
+HOST image=gcc@sha256:9188ac751ca24431dc43dbd142a223c98ea74f01d2858e84d30ba342a0d67844 platform=linux/amd64 memory=8g swap_limit=8g network=none cpus=4
+/lean-release.tar.zst: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+CLEAN BUILD .lake absent memory.max=8589934592 memory.swap.max=0 network=lo
+COMMAND ['bash', './audit.sh', '13', 'proof']
+⚠ [2/52] Built Base (853ms)
+warning: Base.lean:75:51: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+✔ [4/52] Built Base:c.o (121ms)
+✔ [5/52] Built Base:dynlib (38ms)
+✔ [6/52] Built Finite (1.1s)
+✔ [8/52] Built Finite:c.o (385ms)
+✔ [9/52] Built Finite:dynlib (41ms)
+✔ [10/52] Built Convolution (705ms)
+⚠ [12/52] Built Blocks (795ms)
+warning: Blocks.lean:55:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [14/52] Built Convolution:c.o (120ms)
+✔ [15/52] Built Convolution:dynlib (37ms)
+✔ [16/52] Built Blocks:c.o (124ms)
+✔ [17/52] Built Blocks:dynlib (36ms)
+⚠ [18/52] Built Packed (1.2s)
+warning: Packed.lean:111:31: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [20/52] Built Packed:c.o (340ms)
+✔ [21/52] Built Packed:dynlib (39ms)
+✔ [22/52] Built Middle (788ms)
+✔ [24/52] Built Middle:c.o (206ms)
+✔ [25/52] Built General (2.6s)
+✔ [27/52] Built Middle:dynlib (37ms)
+✔ [28/52] Built General:c.o (67ms)
+✔ [29/52] Built General:dynlib (36ms)
+⚠ [30/52] Built Prefix (916ms)
+warning: Prefix.lean:23:38: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.toNat, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [32/52] Built Prefix:c.o (109ms)
+✔ [33/52] Built Prefix:dynlib (36ms)
+✔ [34/52] Built PairCount (800ms)
+✔ [36/52] Built PairCount:c.o (117ms)
+✔ [37/52] Built PairCount:dynlib (39ms)
+✔ [38/52] Built OddPairs (1.1s)
+✔ [40/52] Built OddPairs:c.o (96ms)
+✔ [41/52] Built OddPairs:dynlib (40ms)
+✔ [42/52] Built Fast (1.3s)
+✔ [44/52] Built Fast:c.o (93ms)
+✔ [45/52] Built UlamCore:shared (57ms)
+✔ [46/52] Built WindowFast (762ms)
+✔ [48/52] Built WindowFast:c.o (134ms)
+✔ [49/52] Built UlamWindow:shared (38ms)
+ℹ [50/52] Built Case8191 (1739s)
+info: Case8191.lean:36:0: 'Ulam.Case8191.even_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_checked._native.native_decide.ax_1_1,
+ left_checked._native.native_decide.ax_1_1,
+ right_checked._native.native_decide.ax_1_1]
+info: Case8191.lean:37:0: 'Ulam.Case8191.four_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_checked._native.native_decide.ax_1_1,
+ left_checked._native.native_decide.ax_1_1,
+ right_checked._native.native_decide.ax_1_1]
+Build completed successfully (52 jobs).
+Ulam.Case8191.even_terms (n : Nat) (hn : n % 2 = 0) : Ulam.U 8191 n ↔ n = 4 ∨ n = 16386 ∨ n = 32768 ∨ n = 268386302
+Ulam.Case8191.four_present : Ulam.U 8191 4 ∧ Ulam.U 8191 16386 ∧ Ulam.U 8191 32768 ∧ Ulam.U 8191 268386302
+Ulam.Case8191.not_three : ¬∀ (n : Nat), n % 2 = 0 → (Ulam.U 8191 n ↔ n = 4 ∨ n = 16386 ∨ n = 32768)
+'Ulam.u_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Packed.packed_even_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam.Case8191.even_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case8191.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case8191.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case8191.right_checked._native.native_decide.ax_1_1]
+'Ulam.Case8191.four_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case8191.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case8191.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case8191.right_checked._native.native_decide.ax_1_1]
+'Ulam.Case8191.not_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Ulam.Case8191.base_checked._native.native_decide.ax_1_1,
+ Ulam.Case8191.left_checked._native.native_decide.ax_1_1,
+ Ulam.Case8191.right_checked._native.native_decide.ax_1_1]
+NegativeClaim.lean:4:2: error: Tactic `decide` proved that the proposition
+  268386302 + 2 = 4 ∨ 268386302 + 2 = 16386 ∨ 268386302 + 2 = 32768 ∨ 268386302 + 2 = 268386302
+is false
+PROOF AUDIT PASS m=13 v=8191 F=268386302
+MEASURE elapsed_seconds=1753.677 cgroup_peak_bytes=8589934592 max_rss_KiB=7629096 status=0
+MEMORY_EVENTS low 0; high 0; max 14595; oom 0; oom_kill 0; oom_group_kill 0; 
+HOST docker_exit=0
